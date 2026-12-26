@@ -1,0 +1,32 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Dataset & intermediate frame/feature caches
+data/
+cache/
+
+# Model weights & exported runtimes
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Videos
+*.MOV
+*.mov
+*.mp4
+*.avi
+
+# Large / non-versioned output artifacts (keep reports, metrics JSON, and figures)
+outputs/*.npz
+outputs/*.xlsx
+outputs/raw_unsynced/

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abb-joint-estimation"
+version = "1.0.0"
+description = "Real-time monocular 6-DoF joint state estimation for ABB GoFa CRB 15000"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "MingzhuoMa" }]
+keywords = ["robotics", "pose-estimation", "dinov2", "kinematics", "abb-robot", "pytorch"]
+dependencies = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "timm>=1.0",
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "opencv-python-headless>=4.8",
+    "Pillow>=10.0",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+abb-prep = "abb_joint_estimation.data_prep:main"
+abb-sync = "abb_joint_estimation.sync_labels:main"
+abb-train-stage1 = "abb_joint_estimation.train_stage1:main"
+abb-extract-features = "abb_joint_estimation.extract_features:main"
+abb-train-temporal = "abb_joint_estimation.train_temporal:main"
+abb-eval = "abb_joint_estimation.evaluate_and_plot:main"
+abb-infer = "abb_joint_estimation.infer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

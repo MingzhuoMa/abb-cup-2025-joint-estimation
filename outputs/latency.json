@@ -1,0 +1,13 @@
+{
+  "batch_size": 1,
+  "precision": "bfloat16",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "n_warmup": 200,
+  "n_iters": 500,
+  "mean_ms": 4.337211903992284,
+  "p50_ms": 4.077820500242524,
+  "p95_ms": 5.376263749894861,
+  "p99_ms": 5.901090361112438,
+  "fps_mean": 230.56286437827205,
+  "fps_p95": 186.00277935016788
+}
